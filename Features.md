@@ -18,3 +18,5 @@ ToDo
 
 # Feedback
 ToDo
+
+You can also read about our [Plans](https://github.com/kurnakovv/eFreelancingTeachers/wiki/Plans)
